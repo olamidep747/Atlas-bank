@@ -355,3 +355,18 @@
  .atlas-signup-form{gap:13px}
  .signup-group{padding:15px 13px;border-radius:13px}
 }
+
+/* Matching administrator workspace styling */
+main.min-h-screen:has(>aside) {background:#f4f8f6!important;color:#18372b!important}
+main.min-h-screen:has(>aside)>aside {background:linear-gradient(160deg,#08b77a,#07885f)!important}
+main.min-h-screen:has(>aside)>aside [class*="bg-amber-300"]{background:#fff!important;color:#07885f!important}
+main.min-h-screen:has(>aside)>aside [class*="text-amber-300"]{color:#e2fff0!important}
+main.min-h-screen:has(>aside)>aside [class*="border-white"]{border-color:#ffffff35!important}
+main.min-h-screen:has(>aside)>section [class*="text-blue-700"]{color:#07885f!important}
+main.min-h-screen:has(>aside)>section [class*="text-blue-600"]{color:#08a875!important}
+main.min-h-screen:has(>aside)>section [class*="bg-blue-50"]{background:#e5f8ef!important}
+main.min-h-screen:has(>aside)>section [class*="border-blue-"]{border-color:#c9efda!important}
+main.min-h-screen:has(>aside)>section [class*="rounded-2xl"][class*="bg-white"]{border-color:#e5eee8!important;box-shadow:0 5px 18px #12472c08!important}
+main.min-h-screen:has(>aside)>section input,main.min-h-screen:has(>aside)>section select,main.min-h-screen:has(>aside)>section textarea{border-radius:11px!important;border-color:#dfeae4!important}
+main.min-h-screen:has(>aside)>section input:focus,main.min-h-screen:has(>aside)>section select:focus,main.min-h-screen:has(>aside)>section textarea:focus{border-color:#08b77a!important;outline-color:#08b77a!important;box-shadow:0 0 0 3px #08b77a18!important}
+main.min-h-screen:has(>aside)>section button[class*="bg-[#15264b]"],main.min-h-screen:has(>aside)>section button[class*="bg-blue-"]{background:#08a875!important;color:white!important}
