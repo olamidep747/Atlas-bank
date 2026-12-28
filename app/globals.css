@@ -497,3 +497,27 @@ main.min-h-screen:has(>aside)>section button[class*="bg-[#15264b]"],main.min-h-s
  .atlas-account-content{padding:0 16px 16px}
  .atlas-quick-actions{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+
+
+/* International banking actions: four-up desktop tiles, two-up mobile tiles. */
+.atlas-banking-section{margin:20px 0 30px}
+.atlas-banking-section-title{margin:0 0 14px}
+.atlas-banking-section-title>span{font-size:9px;font-weight:850;letter-spacing:.15em;color:#2563eb}
+.atlas-banking-section-title h2{margin:5px 0 3px;font-size:20px;letter-spacing:-.035em;color:#102b54}
+.atlas-banking-section-title p{margin:0;font-size:11px;color:#7b8da8}
+.atlas-banking-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.atlas-banking-grid button{aspect-ratio:1/1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;padding:13px 10px;text-align:center;background:#fff;border:1px solid #e3ebf6;border-radius:17px;box-shadow:0 5px 17px #102b540a;cursor:pointer;transition:transform .18s,border-color .18s,background .18s}
+.atlas-banking-grid button:hover{transform:translateY(-2px);border-color:#8db8f2;background:#f8fbff}
+.atlas-banking-grid button>b{font-size:12px;line-height:1.3;color:#16345f}
+.atlas-banking-grid button>small{font-size:9px;line-height:1.4;color:#8293aa}
+.atlas-banking-icon{width:47px;height:47px;display:grid;place-items:center;border-radius:15px;background:#eaf2ff;color:#2563eb}
+.atlas-wire-checklist{margin-top:16px;padding:15px 16px;border:1px solid #e2eaf5;border-radius:15px;background:#f8fbff;color:#18375f}
+.atlas-wire-checklist>b{font-size:12px}
+.atlas-wire-checklist ul{margin:10px 0 0;padding-left:18px;display:grid;gap:7px}
+.atlas-wire-checklist li{font-size:11px;line-height:1.5;color:#61738e}
+@media(max-width:700px){
+ .atlas-banking-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .atlas-banking-grid button{padding:12px 8px}
+ .atlas-banking-icon{width:43px;height:43px}
+ .atlas-banking-section-title h2{font-size:18px}
+}
