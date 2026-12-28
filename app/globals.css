@@ -243,3 +243,115 @@
 .atlas-chat-typing i:nth-child(3){animation-delay:.3s}
 @keyframes atlas-chat-dot{0%,60%,100%{transform:translateY(0);opacity:.55}30%{transform:translateY(-4px);opacity:1}}
 @media(prefers-reduced-motion:reduce){.atlas-chat-typing i{animation:none}}
+
+
+/* ATLAS mobile-banking refresh — OPay-inspired layout, with original ATLAS branding. */
+:root{--atlas-green:#08b77a;--atlas-green-dark:#07885f;--atlas-mint:#e5f8ef;--atlas-bg:#f4f8f6;--atlas-ink:#172b25;--atlas-muted:#82918a}
+.login-page{background:var(--atlas-bg);grid-template-columns:minmax(300px,.82fr) 1.18fr}
+.login-art{background:linear-gradient(150deg,#08b77a 0%,#079b6b 58%,#087b5c 100%);padding:42px 8%}
+.login-art:before{content:"";position:absolute;width:560px;height:560px;border:1px solid #ffffff26;border-radius:50%;right:-270px;top:18%;box-shadow:0 0 0 45px #ffffff0c,0 0 0 95px #ffffff09}
+.login-art:after{content:"A";position:absolute;right:3%;bottom:-13%;font:800 340px/1 Manrope;color:#ffffff0b;pointer-events:none}
+.login-brand>span:last-child>span{color:#d7ffeb}
+.login-brand-mark{background:#fff;color:#079b6b;border-radius:12px}
+.login-art-lines{opacity:.12}
+.login-art-lines i{background:linear-gradient(180deg,transparent,#fff 25%,#fff 75%,transparent)}
+.login-art-copy h1 span{color:#d7ffeb}
+.login-art-copy p{color:#e5fff2}
+.login-art-copy .section-kicker{color:#e1fff0}
+.login-assurance{color:#f0fff7}
+.login-art-footer{color:#d9ffed}
+.login-form-side{background:#f7faf8}
+.login-form-wrap{max-width:470px}
+.login-form-wrap:has(.atlas-signup-form){max-width:720px}
+.login-form-wrap h2{color:#18352a}
+.login-form-wrap>form label{color:#304b40}
+.login-form-wrap>form input,.password-input{border-radius:12px}
+.login-form-wrap>form input,.password-input input{background:#fff;border-color:#dfeae4}
+.login-form-wrap>form input:focus,.password-input:focus-within{border-color:var(--atlas-green);box-shadow:0 0 0 3px #08b77a18}
+.login-submit,.button-gold.login-submit{background:var(--atlas-green)!important;color:#fff!important;border-radius:12px!important;box-shadow:0 9px 20px #08b77a24!important}
+.login-submit:hover{background:var(--atlas-green-dark)!important}
+.login-help a,.login-heading-kicker{color:var(--atlas-green-dark)}
+.login-divider:before{background:#e2ebe5}
+.login-divider span{background:#f7faf8;color:#91a097}
+.signup-group{border-color:#e4eee8;border-radius:15px;box-shadow:0 5px 18px #0b50320a}
+.signup-group-heading>span{background:var(--atlas-mint);color:var(--atlas-green-dark)}
+.signup-field input:focus,.signup-field select:focus,.country-picker-trigger:focus{border-color:var(--atlas-green);box-shadow:0 0 0 3px #08b77a18}
+.country-picker-options button:hover,.country-picker-options button.active{background:var(--atlas-mint);color:var(--atlas-green-dark)}
+.atlas-dashboard{background:var(--atlas-bg);color:var(--atlas-ink)}
+.atlas-side-nav{background:#fff;color:#40584d;border-right:1px solid #e7eee9}
+.atlas-dash-brand{color:#18372b}
+.atlas-dash-brand>span:last-child>span{color:var(--atlas-green-dark)}
+.atlas-dash-mark{background:var(--atlas-green);color:#fff;border-radius:11px}
+.atlas-nav-label{color:#9aa9a0}
+.atlas-nav-link{color:#65786e;border-radius:12px}
+.atlas-nav-link svg{color:#8b9c92}
+.atlas-nav-link-button:hover{background:#eff9f3;color:#087c58}
+.atlas-nav-link.active{background:var(--atlas-mint);color:#087c58}
+.atlas-nav-link.active svg{color:var(--atlas-green-dark)}
+.atlas-side-security{border-color:#e8eee9}
+.atlas-side-security>svg{color:var(--atlas-green)}
+.atlas-side-security b{color:#314b3e}
+.atlas-side-security small{color:#84938a}
+.atlas-dash-header{border-color:#e6eee8}
+.atlas-dash-header h1,.atlas-dash-welcome h2,.atlas-dash-section-heading h3{color:#18372b}
+.atlas-notification{border-color:#e4ece6;color:#557165;border-radius:12px}
+.atlas-user-chip>span{background:var(--atlas-mint);color:var(--atlas-green-dark)}
+.atlas-dash-overline,.atlas-dash-section-heading>div>span{color:#83968b}
+.atlas-dash-welcome p{color:var(--atlas-green-dark)}
+.atlas-dash-welcome>div>span{color:#82938a}
+.atlas-savings-card{background:linear-gradient(115deg,#08b77a 0%,#079c6c 62%,#087e5b 100%);border-radius:19px;box-shadow:0 13px 28px #08a96f22}
+.atlas-savings-icon{background:#ffffff25;color:#fff;border-radius:12px}
+.atlas-account-status{color:#e5fff2}
+.atlas-savings-bottom small{color:#d5f7e7}
+.atlas-savings-footnote{color:#d2f5e4}
+.atlas-quick-action{border-color:#e6eee8;border-radius:14px;box-shadow:0 5px 16px #12472c08}
+.atlas-quick-action>span{background:var(--atlas-mint);color:var(--atlas-green-dark);border-radius:12px}
+.atlas-quick-action b{color:#274638}
+.atlas-dash-panel{border-color:#e6eee8;border-radius:15px;box-shadow:0 4px 16px #12472c06}
+.atlas-empty-state>span{background:var(--atlas-mint);color:var(--atlas-green-dark)}
+.atlas-help-panel{background:#f0fbf5;border-color:#d8f0e2}
+.atlas-help-icon{background:#dff7e9;color:var(--atlas-green-dark)}
+.atlas-help-panel h3{color:#234b39}
+.atlas-help-panel a{color:var(--atlas-green-dark)}
+.atlas-dash-footer{color:#94a198}
+.atlas-dash-footer svg,.atlas-dash-date svg{color:var(--atlas-green)}
+.atlas-spinner{border-color:#d7eee2;border-top-color:var(--atlas-green)}
+.atlas-mobile-bottom-nav{border-color:#e4eee7;border-radius:21px;box-shadow:0 12px 34px #12472c18}
+.atlas-mobile-bottom-nav a.is-active{color:var(--atlas-green-dark)}
+.atlas-mobile-bottom-nav a.is-active span,.atlas-mobile-account-slot>button.is-active span{background:var(--atlas-mint);color:var(--atlas-green-dark);box-shadow:inset 0 0 0 1px #c9efda}
+.atlas-mobile-account-slot>button.is-active{color:var(--atlas-green-dark)}
+.atlas-mobile-account-options{border-color:#e3eee6}
+.atlas-mobile-account-options button:active{background:var(--atlas-mint)}
+.atlas-account-expand-icon{color:#8aa398}
+.atlas-copy-account-number svg,.atlas-copy-account-number span{color:#e4fff1}
+.atlas-chat-typing{background:#e5f7ed}
+@media(max-width:760px){
+ .atlas-side-nav{background:#fff;box-shadow:15px 0 40px #0b50321a}
+ .atlas-dash-menu-button{border-color:#e4eee7;color:#426454;border-radius:11px}
+ .atlas-dash-main{padding-left:5%;padding-right:5%}
+ .atlas-savings-card{padding:21px 18px 17px}
+}
+@media(max-width:680px){
+ .login-page{display:flex;flex-direction:column;min-height:100dvh;background:#f7faf8}
+ .login-art{min-height:205px;padding:23px 7%;flex:none}
+ .login-brand{font-size:19px}
+ .login-brand-mark{width:34px;height:34px;font-size:21px}
+ .login-art-copy{margin:22px 0 4px;padding:0;max-width:100%}
+ .login-art-copy .section-kicker{font-size:8px}
+ .login-art-copy h1{font-size:31px;line-height:1.08;margin:9px 0 7px;letter-spacing:-.045em}
+ .login-art-copy p{font-size:11px;line-height:1.5;margin:0;max-width:310px}
+ .login-assurance,.login-art-footer,.login-art-lines{display:none}
+ .login-art:after{font-size:190px;right:0;bottom:-30%}
+ .login-form-side{flex:1;padding:25px 6% 38px;background:#f7faf8}
+ .back-home{font-size:11px}
+ .login-form-wrap{width:100%;max-width:480px;margin:22px auto 0;padding:24px 19px;background:#fff;border:1px solid #e7efe9;border-radius:19px;box-shadow:0 8px 28px #174d3210}
+ .login-form-wrap:has(.atlas-signup-form){max-width:100%;padding:20px 14px}
+ .login-form-wrap h2{font-size:27px}
+ .login-mobile-brand{color:#214a37}
+ .login-mobile-brand .login-brand-mark{background:var(--atlas-mint);color:var(--atlas-green-dark)}
+ .login-form-wrap>form input,.password-input{height:49px}
+ .login-submit{min-height:51px}
+ .login-divider span{background:#fff}
+ .atlas-signup-form{gap:13px}
+ .signup-group{padding:15px 13px;border-radius:13px}
+}
