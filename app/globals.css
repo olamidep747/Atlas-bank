@@ -438,3 +438,62 @@ main.min-h-screen:has(>aside)>section button[class*="bg-[#15264b]"],main.min-h-s
 .login-form-wrap input:focus{border-color:#2563eb!important;box-shadow:0 0 0 3px #2563eb18!important}
 .login-submit,.button-gold{background:#2563eb!important;color:#fff!important}
 .login-submit:hover,.button-gold:hover{background:#1d4ed8!important}
+
+
+/* Atlas service hub: compact OPay-style square tiles and independent collapsible panels. */
+.atlas-savings-card{background:linear-gradient(125deg,#0a2a63 0%,#1555bd 58%,#2879e8 100%)!important;color:#fff!important;overflow:hidden}
+.atlas-account-toggle{width:100%;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:17px 19px;border:0;background:transparent;color:#fff;text-align:left;cursor:pointer}
+.atlas-account-toggle-left,.atlas-account-toggle-right{display:flex;align-items:center;gap:12px}
+.atlas-account-toggle-left>span:last-child{display:flex;flex-direction:column;gap:3px}
+.atlas-account-toggle-left b{font-size:14px;font-weight:800}
+.atlas-account-toggle-left small{font-size:11px;color:#d5e5ff}
+.atlas-account-toggle-right{gap:13px;color:#dceaff}
+.atlas-account-toggle-right>svg{transition:transform .2s ease}
+.atlas-account-toggle-right>svg.is-rotated,.atlas-services-heading-action>svg.is-rotated{transform:rotate(180deg)}
+.atlas-account-toggle .atlas-savings-icon{width:39px;height:39px;display:grid;place-items:center;background:#ffffff20;border-radius:12px}
+.atlas-account-toggle .atlas-account-status{font-size:9px;letter-spacing:.1em}
+.atlas-account-content{padding:0 20px 18px}
+.atlas-account-content .atlas-savings-label{font-size:15px;font-weight:800;margin:4px 0}
+.atlas-account-content .atlas-savings-currency{font-size:11px;color:#d7e7ff}
+.atlas-account-content .atlas-savings-bottom{margin-top:18px}
+.atlas-account-content .atlas-savings-bottom small{color:#c7dcff}
+.atlas-account-content .atlas-savings-bottom strong{color:#fff}
+.atlas-account-content .atlas-savings-footnote{color:#c7dcff}
+.atlas-savings-card.is-collapsed{padding-bottom:0}
+.atlas-services-section{margin-top:24px}
+.atlas-services-heading{width:100%;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:0 0 14px;border:0;background:transparent;text-align:left;cursor:pointer}
+.atlas-services-heading-copy{display:flex;flex-direction:column;gap:4px}
+.atlas-services-heading-copy>span{font-size:9px;font-weight:850;letter-spacing:.15em;color:#2563eb}
+.atlas-services-heading-copy>b{font-size:20px;letter-spacing:-.04em;color:#102b54}
+.atlas-services-heading-copy>small{font-size:11px;color:#7b8da8}
+.atlas-services-heading-action{display:flex;align-items:center;gap:7px;padding:8px 11px;border:1px solid #dbe7f7;border-radius:11px;background:#fff;color:#2459a9;font-size:11px;font-weight:750}
+.atlas-services-heading-action svg{transition:transform .2s ease}
+.atlas-service-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.atlas-service-grid button{aspect-ratio:1/1;min-height:0;padding:14px 10px;align-items:center;justify-content:center;text-align:center;gap:9px;border:1px solid #e3ebf6;border-radius:17px;background:#fff;box-shadow:0 5px 17px #102b540a}
+.atlas-service-grid button:hover{border-color:#8db8f2;background:#f8fbff;transform:translateY(-2px)}
+.atlas-service-grid button>b{margin:0;font-size:12px;color:#16345f}
+.atlas-service-grid button>small{margin:0;font-size:9px;color:#8293aa;line-height:1.35}
+.atlas-service-grid button>i{display:none}
+.atlas-service-icon{width:47px;height:47px;border-radius:15px;display:grid;place-items:center}
+.atlas-service-icon.mint,.atlas-service-icon.blue{background:#eaf2ff;color:#2563eb}
+.atlas-service-icon.lilac{background:#f0edff;color:#765bd3}
+.atlas-service-icon.peach{background:#fff1e8;color:#db874c}
+.atlas-service-icon.yellow{background:#fff7df;color:#c18d17}
+.atlas-service-icon.pink{background:#fff0f5;color:#d45d91}
+.atlas-quick-actions{grid-template-columns:repeat(3,minmax(0,1fr))}
+.atlas-quick-actions button{border:1px solid #e3ebf6}
+.atlas-quick-actions b{color:#18375f}
+.atlas-action-icon{background:#eaf2ff;color:#2563eb}
+.atlas-service-detail{border-color:#dce8f7}
+.atlas-service-detail-head h2,.atlas-service-detail-body b{color:#17345f}
+.atlas-service-detail-head>div>span{color:#2563eb!important}
+.atlas-detail-lock{background:#eaf2ff;color:#2563eb}
+@media(max-width:700px){
+ .atlas-service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ .atlas-service-grid button{aspect-ratio:1/1;min-height:0;padding:12px 9px}
+ .atlas-service-icon{width:44px;height:44px}
+ .atlas-services-heading-copy>b{font-size:18px}
+ .atlas-account-toggle{padding:15px}
+ .atlas-account-content{padding:0 16px 16px}
+ .atlas-quick-actions{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
