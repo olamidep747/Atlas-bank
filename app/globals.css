@@ -14,6 +14,51 @@
 .mobile-panel[hidden]{display:none!important}
 
 
+/* ATLAS login: distinctive, brighter editorial backdrop */
+.login-art{
+  background:
+    radial-gradient(ellipse at 18% 18%,rgba(0,119,255,.42),transparent 38%),
+    radial-gradient(ellipse at 82% 78%,rgba(255,216,77,.13),transparent 32%),
+    linear-gradient(135deg,#0b2b5a 0%,#092044 48%,#06152f 100%);
+}
+.login-art::before{
+  content:"";
+  position:absolute;
+  width:min(72vw,760px);height:min(72vw,760px);
+  right:-32%;top:12%;
+  border:1px solid rgba(127,184,255,.22);
+  border-radius:50%;
+  box-shadow:0 0 0 34px rgba(92,160,255,.035),0 0 0 86px rgba(92,160,255,.03),0 0 0 145px rgba(92,160,255,.025);
+  background:repeating-radial-gradient(circle at center,transparent 0 42px,rgba(131,185,255,.11) 43px 44px,transparent 45px 82px);
+  pointer-events:none;
+}
+.login-art::after{
+  content:"A";
+  position:absolute;right:-2%;bottom:5%;
+  font:800 clamp(280px,38vw,540px)/.8 Manrope,sans-serif;
+  letter-spacing:-.12em;color:rgba(255,255,255,.035);
+  pointer-events:none;
+}
+.login-art-lines{opacity:.18;background-image:linear-gradient(115deg,transparent 0 49.8%,rgba(145,195,255,.22) 50%,transparent 50.2%),linear-gradient(rgba(145,195,255,.08) 1px,transparent 1px);background-size:100% 100%,100% 74px}
+.login-art-lines i{display:none}
+.login-art-copy{max-width:540px}
+.login-art-copy .section-kicker{color:#ffd84d}
+.login-art-copy h1 span{color:#79b8ff}
+.login-assurance{width:max-content;max-width:100%;padding:12px 15px;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(255,255,255,.07);backdrop-filter:blur(12px)}
+.login-brand-mark{background:linear-gradient(145deg,#2388ff,#0751b5);box-shadow:0 8px 25px rgba(0,102,255,.35)}
+.login-form-side{background:radial-gradient(ellipse at 100% 0%,#eaf2ff 0,transparent 38%),#f8fafc}
+.login-form-wrap{padding:clamp(22px,4vw,38px);border:1px solid #e6edf6;border-radius:18px;background:rgba(255,255,255,.88);box-shadow:0 24px 70px rgba(10,31,68,.08);backdrop-filter:blur(14px)}
+.login-form-wrap h2{font-size:clamp(38px,4vw,46px)}
+.login-form-wrap input{border-radius:8px}
+.login-submit{border-radius:8px;min-height:54px}
+@media(max-width:700px){
+  .login-art{background:radial-gradient(ellipse at 90% 15%,rgba(0,119,255,.42),transparent 42%),linear-gradient(135deg,#0b2b5a,#06152f)}
+  .login-art::before{width:390px;height:390px;right:-44%;top:-20%}
+  .login-art::after{font-size:260px;right:-2%;bottom:-2%}
+  .login-art-copy h1 span{color:#79b8ff}
+  .login-form-wrap{padding:24px 20px;border-radius:14px}
+}
+
 /* ATLAS signup: calm, grouped layout with generous spacing */
 .login-form-wrap:has(.atlas-signup-form){max-width:680px}
 .atlas-signup-form{display:flex;flex-direction:column;gap:25px}
