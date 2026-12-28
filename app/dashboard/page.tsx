@@ -4,7 +4,8 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import {
   ArrowDownLeft, ArrowUpRight, Bell, ChevronDown, CreditCard,
-  Headphones, Home, LogOut, Menu, Settings, ShieldCheck, Wallet, X, Banknote, LayoutGrid, Copy, Check
+  Headphones, Home, LogOut, Menu, Settings, ShieldCheck, Wallet, X, Banknote, LayoutGrid, Copy, Check,
+  PiggyBank, TrendingUp, Vault, HandCoins, Gift, Smartphone, Receipt, Send, History, UserRound, CircleHelp, Plus, LockKeyhole
 } from "lucide-react";
 import { getSupabaseBrowserClient } from "@/lib/supabase/client";
 import SupportChat from "@/app/components/SupportChat";
@@ -29,6 +30,7 @@ export default function DashboardPage() {
   const currencyDisplay = normalizedCurrency === "EUR" ? "€" : normalizedCurrency;
   const [activeAction, setActiveAction] = useState<"withdraw" | "transfer" | "deposit" | null>(null);
   const [selectedActivity, setSelectedActivity] = useState<AccountActivity | null>(null);
+  const [activeService, setActiveService] = useState<string | null>(null);
 
   useEffect(() => {
     const supabase = getSupabaseBrowserClient();
@@ -100,9 +102,15 @@ export default function DashboardPage() {
     <main className="atlas-dashboard">
       <aside className={`atlas-side-nav ${menuOpen ? "is-open" : ""}`}>
         <a className="atlas-dash-brand" href="/"><span className="atlas-dash-mark">A</span><span>ATLAS<span>BANK</span></span></a>
-        <div className="atlas-nav-label">YOUR BANK</div>
-        <a className="atlas-nav-link active" href="/dashboard"><Home size={18}/> Overview</a>
+        <div className="atlas-nav-label">ATLAS MENU</div>
+        <a className="atlas-nav-link active" href="/dashboard"><Home size={18}/> Home</a>
+        <a className="atlas-nav-link" href="#atlas-services"><PiggyBank size={18}/> Savings</a>
+        <a className="atlas-nav-link" href="#atlas-services"><TrendingUp size={18}/> Wealth</a>
+        <a className="atlas-nav-link" href="#atlas-services"><Vault size={18}/> Cashbox</a>
+        <a className="atlas-nav-link" href="#atlas-services"><HandCoins size={18}/> Finance</a>
+        <a className="atlas-nav-link" href="#atlas-services"><HandCoins size={18}/> Loans</a>
         <a className="atlas-nav-link" href="#cards"><CreditCard size={18}/> Cards</a>
+        <a className="atlas-nav-link" href="#atlas-services"><Gift size={18}/> Rewards</a>
         <div className="atlas-nav-label atlas-nav-label-spaced">PERSONAL</div>
         <button type="button" className="atlas-nav-link atlas-nav-link-button" onClick={() => window.dispatchEvent(new Event("atlas-open-support"))}><Headphones size={18}/> Support</button>
         <a className="atlas-nav-link" href="#settings"><Settings size={18}/> Settings</a>
@@ -126,6 +134,34 @@ export default function DashboardPage() {
           <div className="atlas-savings-bottom"><div><small>Account balance</small><strong>{currencyDisplay} {balance}</strong></div><div><small>Account number</small>{accountNumber ? <button type="button" className="atlas-copy-account-number" onClick={copyAccountNumber} aria-label="Copy account number"><strong>{accountNumber}</strong>{accountCopied ? <Check size={15}/> : <Copy size={15}/>}<span>{accountCopied ? "Copied" : "Tap to copy"}</span></button> : <strong>Being assigned</strong>}</div><div className="atlas-savings-account"><small>Account holder</small><strong>{name}</strong></div></div>
           <div className="atlas-savings-footnote">Your account number is permanently assigned and linked to your profile.</div>
         </section>
+
+
+        <section className="atlas-quick-actions" aria-label="Quick actions">
+          <button type="button" onClick={() => setActiveAction("transfer")}><span className="atlas-action-icon"><Send size={19}/></span><b>Transfer</b></button>
+          <button type="button" onClick={() => setActiveAction("deposit")}><span className="atlas-action-icon"><Plus size={19}/></span><b>Add money</b></button>
+          <button type="button" onClick={() => setActiveAction("withdraw")}><span className="atlas-action-icon"><ArrowUpRight size={19}/></span><b>Withdraw</b></button>
+          <button type="button" onClick={() => setActiveService("Airtime & data")}><span className="atlas-action-icon"><Smartphone size={19}/></span><b>Airtime</b></button>
+        </section>
+
+        <section className="atlas-services-section" id="atlas-services">
+          <div className="atlas-services-heading"><div><span>EXPLORE ATLAS</span><h2>More ways to manage your money</h2></div><small>YOUR FINANCIAL TOOLKIT</small></div>
+          <div className="atlas-service-grid">
+            <button type="button" onClick={() => setActiveService("Savings")}><span className="atlas-service-icon mint"><PiggyBank size={22}/></span><b>Savings</b><small>Build your savings goals</small><i>Explore <ArrowUpRight size={14}/></i></button>
+            <button type="button" onClick={() => setActiveService("Wealth")}><span className="atlas-service-icon blue"><TrendingUp size={22}/></span><b>Wealth</b><small>Explore wealth tools</small><i>Explore <ArrowUpRight size={14}/></i></button>
+            <button type="button" onClick={() => setActiveService("Cashbox")}><span className="atlas-service-icon lilac"><Vault size={22}/></span><b>Cashbox</b><small>Set money aside</small><i>Explore <ArrowUpRight size={14}/></i></button>
+            <button type="button" onClick={() => setActiveService("Finance")}><span className="atlas-service-icon peach"><Receipt size={22}/></span><b>Finance</b><small>Manage financial plans</small><i>Explore <ArrowUpRight size={14}/></i></button>
+            <button type="button" onClick={() => setActiveService("Loans")}><span className="atlas-service-icon yellow"><HandCoins size={22}/></span><b>Loans</b><small>View credit information</small><i>Explore <ArrowUpRight size={14}/></i></button>
+            <button type="button" onClick={() => setActiveService("Rewards")}><span className="atlas-service-icon pink"><Gift size={22}/></span><b>Rewards</b><small>Benefits and offers</small><i>Explore <ArrowUpRight size={14}/></i></button>
+            <button type="button" onClick={() => setActiveService("Airtime & data")}><span className="atlas-service-icon blue"><Smartphone size={22}/></span><b>Airtime & data</b><small>Mobile top-ups</small><i>Explore <ArrowUpRight size={14}/></i></button>
+            <button type="button" onClick={() => setActiveService("Bill payments")}><span className="atlas-service-icon mint"><Receipt size={22}/></span><b>Bill payments</b><small>Everyday bill services</small><i>Explore <ArrowUpRight size={14}/></i></button>
+          </div>
+        </section>
+
+        {activeService && <section className="atlas-service-detail" aria-live="polite">
+          <div className="atlas-service-detail-head"><div><span>ATLAS {activeService.toUpperCase()}</span><h2>{activeService}</h2></div><button type="button" onClick={() => setActiveService(null)} aria-label="Close service"><X size={19}/></button></div>
+          <div className="atlas-service-detail-body"><span className="atlas-detail-lock"><LockKeyhole size={22}/></span><div><b>{activeService} is part of the Atlas experience</b><p>This section is being prepared. Product terms, eligibility, fees, and any available actions will be shown here before the service is activated.</p></div></div>
+          <div className="atlas-service-preview-note">Preview only · No savings, investments, loans, airtime, or bill payments are being created or processed here.</div>
+        </section>}
 
         {activeAction && (
           <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#071126]/70 p-4" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setActiveAction(null); }}>
