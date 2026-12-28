@@ -599,3 +599,31 @@ main.min-h-screen:has(>aside)>section button[class*="bg-[#15264b]"],main.min-h-s
   .atlas-financial-history-modal>header{padding:18px}
   .atlas-financial-history-list{padding-right:13px;padding-left:13px}
 }
+
+
+/* Dedicated Financial History route */
+.atlas-history-page{min-height:100dvh!important;padding:clamp(16px,4vw,42px)!important;background:#f3f7fc!important}
+.atlas-history-main{width:min(100%,1040px);margin:0 auto}
+.atlas-history-page-header{display:flex;align-items:flex-start;gap:15px;margin:5px 0 25px}
+.atlas-history-page-header>button{width:43px;height:43px;display:grid;place-items:center;flex:none;border:1px solid #dce7f5;border-radius:14px;background:#fff;color:#1d4f91;box-shadow:0 4px 14px #102b5409}
+.atlas-history-page-header>div>span{font-size:9px;font-weight:850;letter-spacing:.15em;color:#2563eb}
+.atlas-history-page-header h1{margin:4px 0;font-size:clamp(24px,4vw,32px);font-weight:850;letter-spacing:-.045em;color:#102b54}
+.atlas-history-page-header p{margin:0;font-size:12px;color:#8293aa}
+.atlas-history-page-card{overflow:hidden;border:1px solid #e1eaf5;border-radius:20px;background:#fff;box-shadow:0 8px 28px #102b5409}
+.atlas-history-page-card-title{display:flex;align-items:center;gap:12px;padding:19px 21px;border-bottom:1px solid #edf1f7}
+.atlas-history-page-card-title>span{width:40px;height:40px;display:grid;place-items:center;border-radius:12px;background:#eaf2ff;color:#2563eb}
+.atlas-history-page-card-title>div{display:flex;flex-direction:column;gap:4px}
+.atlas-history-page-card-title b{font-size:14px;color:#17345f}
+.atlas-history-page-card-title small{font-size:10px;color:#8293aa}
+.atlas-history-page .atlas-financial-history-list{padding:4px 20px 14px}
+.atlas-history-page .atlas-financial-history-list>button{padding:17px 3px}
+.atlas-history-page-footnote{margin:15px 2px;font-size:10px;line-height:1.6;color:#8493a8}
+@media(max-width:600px){
+ .atlas-history-page{padding:17px 13px 30px!important}
+ .atlas-history-page-header{margin-bottom:18px}
+ .atlas-history-page-card{border-radius:17px}
+ .atlas-history-page .atlas-financial-history-list{padding:2px 12px 10px}
+ .atlas-history-page .atlas-financial-history-list>button{gap:9px;padding:14px 1px}
+ .atlas-history-page .atlas-history-direction{width:35px;height:35px}
+ .atlas-history-page .atlas-history-amount>b{font-size:10px}
+}
