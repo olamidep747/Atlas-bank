@@ -627,3 +627,32 @@ main.min-h-screen:has(>aside)>section button[class*="bg-[#15264b]"],main.min-h-s
  .atlas-history-page .atlas-history-direction{width:35px;height:35px}
  .atlas-history-page .atlas-history-amount>b{font-size:10px}
 }
+
+
+/* Installable ATLAS mobile web app */
+.atlas-pwa-install{
+  position:fixed;right:17px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:45;
+  min-height:46px;display:flex;align-items:center;justify-content:center;gap:9px;
+  padding:0 17px;border:1px solid #ffffff30;border-radius:999px;
+  background:#0a1f44;color:#fff;font-size:12px;font-weight:800;
+  box-shadow:0 9px 28px #071a3860;cursor:pointer;
+}
+.atlas-pwa-install svg{color:#ffd84d}
+.atlas-pwa-install:active{transform:scale(.98)}
+.atlas-pwa-help{width:min(100%,440px);padding:22px;border-radius:22px;background:#fff;box-shadow:0 25px 80px #07112655}
+.atlas-pwa-help>header{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
+.atlas-pwa-help>header>div>span{font-size:9px;font-weight:850;letter-spacing:.15em;color:#2563eb}
+.atlas-pwa-help h2{margin:5px 0 0;font-size:22px;line-height:1.2;font-weight:850;letter-spacing:-.04em;color:#102b54}
+.atlas-pwa-help>header>button{width:34px;height:34px;display:grid;place-items:center;border:0;border-radius:50%;background:#f0f4fa;color:#526783}
+.atlas-pwa-help>p{font-size:12px;line-height:1.65;color:#72829a}
+.atlas-pwa-instruction{display:flex;flex-direction:column;gap:7px;margin-top:10px;padding:14px;border:1px solid #e2eaf5;border-radius:13px;background:#f8fbff}
+.atlas-pwa-instruction>b{font-size:12px;color:#17345f}
+.atlas-pwa-instruction>span{display:block;font-size:11px;line-height:1.65;color:#72829a}
+.atlas-pwa-instruction>span svg{display:inline;vertical-align:middle;color:#2563eb}
+.atlas-pwa-note{padding:11px 12px;border-radius:10px;background:#fff8e6;color:#86621b!important;font-size:10px!important}
+.atlas-pwa-done{width:100%;min-height:44px;margin-top:8px;border:0;border-radius:12px;background:#0a1f44;color:#fff;font-size:12px;font-weight:800}
+@media(max-width:700px){
+ .atlas-pwa-install{right:12px;bottom:calc(82px + env(safe-area-inset-bottom));min-height:43px;padding:0 14px;font-size:11px}
+ .atlas-pwa-help{padding:19px;border-radius:19px}
+}
+@media(display-mode:standalone){.atlas-pwa-install{display:none}}
