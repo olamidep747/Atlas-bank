@@ -112,7 +112,6 @@ export default function DashboardPage() {
         <a className="atlas-nav-link" href="#atlas-services"><HandCoins size={18}/> Finance</a>
         <a className="atlas-nav-link" href="#atlas-services"><HandCoins size={18}/> Loans</a>
         <a className="atlas-nav-link" href="#cards"><CreditCard size={18}/> Cards</a>
-        <a className="atlas-nav-link" href="#atlas-services"><Gift size={18}/> Rewards</a>
         <div className="atlas-nav-label atlas-nav-label-spaced">PERSONAL</div>
         <button type="button" className="atlas-nav-link atlas-nav-link-button" onClick={() => window.dispatchEvent(new Event("atlas-open-support"))}><Headphones size={18}/> Support</button>
         <a className="atlas-nav-link" href="#settings"><Settings size={18}/> Settings</a>
@@ -162,7 +161,6 @@ export default function DashboardPage() {
             <button type="button" onClick={() => setActiveService("Cashbox")}><span className="atlas-service-icon lilac"><Vault size={22}/></span><b>Cashbox</b><small>Set money aside</small><i>Explore <ArrowUpRight size={14}/></i></button>
             <button type="button" onClick={() => setActiveService("Finance")}><span className="atlas-service-icon peach"><Receipt size={22}/></span><b>Finance</b><small>Manage financial plans</small><i>Explore <ArrowUpRight size={14}/></i></button>
             <button type="button" onClick={() => setActiveService("Loans")}><span className="atlas-service-icon yellow"><HandCoins size={22}/></span><b>Loans</b><small>View credit information</small><i>Explore <ArrowUpRight size={14}/></i></button>
-            <button type="button" onClick={() => setActiveService("Rewards")}><span className="atlas-service-icon pink"><Gift size={22}/></span><b>Rewards</b><small>Benefits and offers</small><i>Explore <ArrowUpRight size={14}/></i></button>
             <button type="button" onClick={() => setActiveService("Cards")}><span className="atlas-service-icon blue"><CreditCard size={22}/></span><b>Cards</b><small>Manage your cards</small><i>Explore <ArrowUpRight size={14}/></i></button>
           </div>}
         </section>
